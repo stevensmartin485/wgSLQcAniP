@@ -1,0 +1,13 @@
+```python
+import random
+
+fruits = ["apple", "banana", "orange", "grape", "kiwi"]
+random_fruit = random.choice(fruits)
+
+print("Today's random fruit is:", random_fruit)
+
+if random_fruit == "kiwi":
+    print("It's time for a tropical treat!")
+else:
+    print("Enjoy your healthy snack!")
+```
